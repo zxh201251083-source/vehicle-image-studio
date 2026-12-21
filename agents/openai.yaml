@@ -1,0 +1,4 @@
+interface:
+  display_name: "车型图工作室 · 标准版"
+  short_description: "从清单制作标准透明车辆对图，校验角度、双轮、车牌透视及贴轮阴影"
+  default_prompt: "使用 $vehicle-image-studio 按清单核对车款、配置与颜色，生成并验收主图与侧视透明 PNG。"
