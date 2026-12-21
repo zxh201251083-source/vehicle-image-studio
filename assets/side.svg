@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="267" height="120" viewBox="0 0 267 120">
+  <title>Profile calibration · front right · schematic</title>
+  <defs>
+    <linearGradient id="body" x2="0" y2="1">
+      <stop stop-color="#fcfefe"/><stop offset=".44" stop-color="#cadae3"/><stop offset=".63" stop-color="#8daabc"/><stop offset="1" stop-color="#e6f1f5"/>
+    </linearGradient>
+    <g id="disc">
+      <circle r="19" fill="#172936"/><circle r="16.7" fill="#263947"/>
+      <circle r="13" fill="#405866" stroke="#d7e8ee" stroke-width="1.8"/>
+      <path d="M-13 0H13M0-13V13M-9-9L9 9M9-9L-9 9" stroke="#d9e8ed" stroke-width="2.2"/>
+      <circle r="3.6" fill="#263947" stroke="#c7dce5" stroke-width="1"/>
+    </g>
+  </defs>
+  <path d="M30 78L228 78L234 88H33Z" fill="#162532"/>
+  <use href="#disc" transform="translate(64 80)"/>
+  <use href="#disc" transform="translate(212 80)"/>
+  <g stroke="#2a4455" stroke-width=".8" stroke-linejoin="round">
+    <path d="M10 77V56L16 48L52 44Q83 25 109 22Q137 19 156 24Q173 29 198 46L235 51Q254 53 256 65L257 82L234 85C234 51 190 50 190 86L86 86C86 50 42 50 42 86L14 83Z" fill="url(#body)"/>
+    <path d="M65 45Q90 26 114 26Q134 24 152 28Q166 31 188 46Z" fill="#293f50"/>
+    <path d="M91 32L87 45M128 25L126 46" stroke="#c7dce5" stroke-width="3"/>
+    <path d="M20 53L229 53M89 77L188 77M87 46L78 58L88 81M126 47L124 81M180 47L183 80M87 83L189 83" fill="none"/>
+    <path d="M98 56H105M138 56H145" stroke-width="2" stroke-linecap="round"/>
+    <path d="M173 49Q171 43 177 42Q184 42 184 47L180 49Z" fill="#c7dce5"/>
+    <path d="M11 55L32 55L29 59L11 60Z" fill="#a85750"/>
+    <path d="M231 55L248 56L254 61L239 60Z" fill="white"/>
+  </g>
+</svg>

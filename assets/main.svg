@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+  <title>Three-quarter calibration · front left · schematic</title>
+  <defs>
+    <linearGradient id="panel" x2="0.12" y2="1">
+      <stop stop-color="#fcfefe"/><stop offset="0.30" stop-color="#b9cfdc"/><stop offset="0.67" stop-color="#8daabc"/><stop offset="1" stop-color="#e6f1f5"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0.8" y2="1">
+      <stop stop-color="#193447"/><stop offset="1" stop-color="#456379"/>
+    </linearGradient>
+    <g id="wheel">
+      <circle r="64" fill="#162532"/>
+      <circle r="57" fill="#263947" stroke="#091924" stroke-width="2"/>
+      <circle r="46" fill="#bbcfd8" stroke="#dce9ef" stroke-width="3"/>
+      <circle r="40" fill="#405866"/>
+      <path d="M-42 0H42M0-42V42M-30-30L30 30M30-30L-30 30" stroke="#d9e8ed" stroke-width="6"/>
+      <circle r="13" fill="#263947" stroke="#b1c8d4" stroke-width="3"/>
+      <circle r="5" fill="#afc2d2"/>
+    </g>
+  </defs>
+  <ellipse cx="116" cy="306" rx="55" ry="54" fill="#172936"/>
+  <path d="M46 296H670V310L378 338L79 334Z" fill="#172936"/>
+  <path d="M300 278L370 205L631 193L679 248L656 301L332 317Z" fill="#0f202e"/>
+  <ellipse cx="611" cy="290" rx="35" ry="54" fill="#192c38"/>
+  <use href="#wheel" transform="translate(624 290) scale(.51 .84375)"/>
+  <ellipse cx="354" cy="300" rx="43" ry="64" fill="#142330"/>
+  <use href="#wheel" transform="translate(372 300) scale(.665 1)"/>
+  <g stroke="#2a4455" stroke-width="1.8" stroke-linejoin="round">
+    <path fill="url(#panel)" d="M29 318L32 244Q31 209 78 196L163 179Q212 139 280 110Q318 94 409 93Q489 92 528 104Q581 120 635 164L675 177Q690 186 691 218L692 285Q686 296 663 301C666 204 590 192 582 306L424 319C430 200 319 191 313 329L86 332Q48 331 29 318Z"/>
+    <path fill="#87a3b5" d="M31 237Q37 213 55 209L282 214Q309 218 313 245L312 324L60 327Q35 323 30 313Z"/>
+    <path fill="url(#glass)" d="M178 177Q236 130 294 113Q337 101 437 105Q404 124 371 174Z"/>
+    <path fill="url(#glass)" d="M396 172Q446 101 479 106Q545 106 620 164Z"/>
+    <path d="M485 106L492 170M562 128L577 166" stroke="#b5cdda" stroke-width="8"/>
+    <path d="M81 196L301 198L374 178M300 213L646 169M430 294L577 281M490 174L491 287M582 170L586 235M412 184L419 253" fill="none"/>
+    <path d="M388 175Q383 154 414 155Q433 159 426 170L402 175L395 182Z" fill="#c3d7e1"/>
+    <path d="M456 203L476 201M547 195L566 193" stroke-width="5" stroke-linecap="round"/>
+    <path fill="#f7fdff" d="M39 224L98 228L113 242L36 237ZM197 243L220 227L308 221L292 237Z"/>
+    <path fill="#243e4d" d="M52 252L267 255L291 309L46 307Z"/>
+    <path d="M45 315L302 318M424 308L580 294" fill="none" stroke-width="4"/>
+  </g>
+  <path fill="#fff" d="M95 263L174 265L174 293L95 291Z"/>
+</svg>
